@@ -271,6 +271,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.radio-service.samsung \
     cbd \
+    SamsungEsimSwitcher \
     secril_config_svc
 
 $(call soong_config_set,cbd,protocol,sipc)
