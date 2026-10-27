@@ -4,11 +4,7 @@
 #
 
 # Camera
-type dmabuf_camera_heap_device, dmabuf_heap_device_type, dev_type, mlstrustedobject;
 type jsqz_device, dev_type;
-
-# Memtrack
-type dmabuf_trace_device, dev_type;
 
 # Sensors
 type range_sensor_device, dev_type;
