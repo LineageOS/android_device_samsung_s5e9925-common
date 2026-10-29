@@ -13,9 +13,6 @@ vendor.bluetooth_nv_ver                                         u:object_r:vendo
 persist.vendor.camera.                                          u:object_r:vendor_camera_prop:s0
 persist.vendor.sys.camera.                                      u:object_r:vendor_camera_prop:s0
 
-# Misc
-ro.vendor.qti.va_aosp.support                                   u:object_r:vendor_placeholder_prop:s0
-
 # NFC
 persist.vendor.nfc.                                             u:object_r:vendor_nfc_prop:s0
 ro.vendor.nfc.                                                  u:object_r:vendor_nfc_prop:s0
