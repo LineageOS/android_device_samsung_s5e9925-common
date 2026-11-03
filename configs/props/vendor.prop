@@ -100,6 +100,7 @@ vendor.powerhal.disp.idle_support=false
 
 # RIL
 ro.telephony.default_cdma_sub=0
+ro.telephony.sim_slots.count=3
 ro.vendor.epdg.support=true
 
 # Wi-Fi
