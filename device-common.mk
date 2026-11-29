@@ -99,7 +99,8 @@ PRODUCT_PACKAGES += \
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.samsung \
-    init.fingerprint.rc
+    init.fingerprint.rc \
+    SamsungBiometricService
 
 # Gatekeeper
 PRODUCT_PACKAGES += \
